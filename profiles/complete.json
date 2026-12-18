@@ -1,0 +1,12 @@
+{
+  "name": "complete",
+  "extends": "advanced",
+  "description": "Acrescenta memória de tarefas e ferramentas de qualidade de código.",
+  "measured": false,
+  "note": "Semgrep e Knip são qualidade de código, não contexto para IA. Knip só se aplica a JS/TS.",
+  "tools": [
+    { "id": "beads", "overlapsWith": ["openspec"], "status": "planned" },
+    { "id": "semgrep", "status": "planned" },
+    { "id": "knip", "appliesTo": ["JavaScript", "TypeScript"], "status": "planned" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "advanced",
+  "extends": "basic",
+  "description": "Acrescenta navegação semântica, documentação atualizada e especificações.",
+  "measured": false,
+  "note": "Só deve ser oferecido depois de medir tokens por tarefa com e sem cada ferramenta.",
+  "tools": [
+    { "id": "serena", "overlapsWith": ["graphify"], "status": "planned" },
+    { "id": "context7", "install": "MCP oficial", "status": "planned" },
+    { "id": "openspec", "status": "planned" }
+  ],
+  "skills": ["architecture-decision-records"]
+}

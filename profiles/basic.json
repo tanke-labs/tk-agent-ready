@@ -1,0 +1,11 @@
+{
+  "name": "basic",
+  "description": "Mínimo útil: grafo do código, saída de comandos condensada e instruções enxutas.",
+  "measured": false,
+  "tools": [
+    { "id": "graphify", "install": "instalador nativo do Graphify", "status": "planned" },
+    { "id": "rtk", "install": "instalador nativo do RTK", "status": "planned" }
+  ],
+  "skills": ["agents-md", "ask-questions-if-underspecified"],
+  "files": ["AGENTS.md", "CLAUDE.md"]
+}
