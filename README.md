@@ -63,4 +63,4 @@ references/     papel, sobreposição e estado de cada ferramenta
 
 ## Licença
 
-A definir.
+[MIT](LICENSE).
