@@ -45,7 +45,9 @@ tokens por tarefa, com e sem cada ferramenta. Hoje nenhuma foi medida
 
 ```
 SKILL.md        interface para o agente
-scripts/        lógica determinística (check.mjs)
+scripts/        lógica determinística (check.mjs, bench.mjs)
+bench/          exemplos de tarefas e configurações do benchmark
+docs/           método do benchmark
 profiles/       perfis de instalação
 templates/      modelos de AGENTS.md e CLAUDE.md
 references/     papel, sobreposição e estado de cada ferramenta
@@ -54,7 +56,8 @@ references/     papel, sobreposição e estado de cada ferramenta
 ## Roadmap
 
 1. `check` (feito).
-2. Benchmark de tokens em 3 projetos reais, antes de ampliar perfis.
+2. Benchmark de tokens em 3 projetos reais, antes de ampliar perfis
+   (método e script prontos, execuções reais pendentes: veja `docs/benchmark.md`).
 3. `setup` do perfil básico: plano com diff, confirmação, manifesto.
 4. `update` incremental e `remove` baseado no manifesto.
 

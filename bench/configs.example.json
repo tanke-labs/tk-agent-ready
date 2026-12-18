@@ -1,0 +1,15 @@
+[
+  {
+    "id": "baseline",
+    "files": {},
+    "mcpServers": {}
+  },
+  {
+    "id": "agents-md-enxuto",
+    "files": {
+      "AGENTS.md": { "from": "templates/AGENTS.md.tpl" },
+      "CLAUDE.md": { "from": "templates/CLAUDE.md.tpl" }
+    },
+    "mcpServers": {}
+  }
+]

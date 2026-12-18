@@ -1,0 +1,12 @@
+[
+  {
+    "id": "onde-valida-login",
+    "prompt": "Em qual arquivo e função a validação das credenciais de login acontece? Responda com o caminho do arquivo e o nome da função, em no máximo 3 linhas.",
+    "expect": ["caminho/do/arquivo.ext", "nomeDaFuncao"]
+  },
+  {
+    "id": "fluxo-pagamento",
+    "prompt": "Liste, em ordem, os arquivos envolvidos desde a requisição de pagamento até a gravação no banco. Só caminhos, um por linha.",
+    "expect": ["controller", "service", "repository"]
+  }
+]
